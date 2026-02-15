@@ -1,0 +1,14 @@
+# dataset path
+path: ./dataset/orc-dataset-v1/split_dataset
+train: ./images/train
+val: ./images/val
+test: ./images/test
+# train: ./dataset/aug-images/train
+# val: ./dataset/aug-images/val
+# test: ./dataset/aug-images/test
+
+# number of classes
+nc: 1
+
+# class names
+names: ['crack',]
